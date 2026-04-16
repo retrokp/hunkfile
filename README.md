@@ -81,7 +81,7 @@ Hunk #2, blocks:
 
 ## License
 
-Licensed under <a href="LICENSE-0BSD">0BSD license</a>.
+Licensed under <a href="LICENSE">0BSD license</a>.
 
 Unless you explicitly state otherwise, any contribution intentionally submitted
 for inclusion in the work by you shall be licensed as above, without any
