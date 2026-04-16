@@ -1,0 +1,32 @@
+[package]
+name = "hunkfile"
+version = "0.2.0"
+description = "Amiga hunk file format reader and writer"
+repository = "https://github.com/retrokp/hunkfile"
+license = "0BSD"
+keywords = ["amiga", "hunk", "parser", "reader", "writer"]
+categories = ["parser-implementations", "encoding", "os"]
+edition = "2024"
+rust-version = "1.94.0"
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+panic = "forbid"
+exit = "forbid"
+unwrap_used = "forbid"
+expect_used = "forbid"
+unimplemented = "forbid"
+todo = "forbid"
+unreachable = "forbid"
+cast_ptr_alignment = "forbid"
+char_lit_as_u8 = "forbid"
+unnecessary_cast = "forbid"
+cast_lossless = "forbid"
+cast_possible_truncation = "forbid"
+cast_possible_wrap = "forbid"
+cast_sign_loss = "forbid"
+checked_conversions = "forbid"
